@@ -2,7 +2,7 @@
 
 **Texte schreiben, während der Beat läuft.** LyricsAssist ist ein lokales Songbuch für Android-Tablets. Alben, Songliste und Editor stehen auf breiten Bildschirmen nebeneinander. Du kannst mit Touch, Tastatur und Maus arbeiten.
 
-[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.6](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.6) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.6/LyricsAssist-1.6-source.zip)
+[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.7](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.7) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.7/LyricsAssist-1.7-source.zip)
 
 Android 9+ · Deutsch und Englisch · Hell und dunkel · Kein Konto nötig
 
@@ -11,7 +11,8 @@ Android 9+ · Deutsch und Englisch · Hell und dunkel · Kein Konto nötig
 1. Lege einen Song an. Wähle **Beat laden** und öffne deine Audiodatei.
 2. Drücke **Strg + Leertaste**, um die Wiedergabe zu starten oder anzuhalten. Setze **A** und **B**, um eine Passage zu wiederholen.
 3. Tippe auf **Strophe**, **Hook**, **Bridge** oder **◇**. Die aktuelle Zeit wird zur Sprungmarke. Tippe auf sie, um den Einsatz noch einmal zu hören.
-4. Über die Uhr findest du frühere Textfassungen. Der Export speichert deinen Text als TXT ohne Zeitangaben.
+4. Mit **Autoscroll** oder **F10** läuft der Text beim Rappen von selbst. Der Regler speichert das Tempo für jeden Song. Ein Tipp auf eine Zeitangabe startet auch einen pausierten Beat.
+5. Über die Uhr findest du frühere Textfassungen. Der Export speichert deinen Text als TXT ohne Zeitangaben.
 
 Organisiere Songs in Alben, EPs und Singles. Gib jedem Song ein Cover und ein eigenes Titelbild. Verschiebe mehrere Einträge gemeinsam in den Papierkorb oder stelle ein Album samt Inhalt wieder her.
 
@@ -27,7 +28,7 @@ Sichere deine Bibliothek regelmäßig und vor einer Deinstallation. Bewahre die 
 
 ## English
 
-**Write lyrics while listening to a local beat.** Organize songs by album, EP or single. Loop a passage, insert a verse, hook, bridge or unnamed cue and tap its timestamp to jump back. Keep previous drafts, export plain text and back up your library. The editor works offline, with English and German interfaces.
+**Write lyrics while listening to a local beat.** Organize songs by album, EP or single. Loop a passage, insert a verse, hook, bridge or unnamed cue and tap its timestamp to jump back. Use F10 or Auto-scroll to rehearse hands-free at a pace saved for each song. Keep previous drafts, export plain text and back up your library. The editor works offline, with English and German interfaces.
 
 [Download the latest signed APK](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest). Open **Settings → Updates** to install future releases or turn off automatic checks. Update requests to GitHub disclose the IP address and app version. Songs and artwork stay on the device. Backups are unencrypted. Store them privately and keep linked audio files separately.
 
