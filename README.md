@@ -2,11 +2,19 @@
 
 **Texte schreiben, während der Beat läuft.** LyricsAssist ist ein lokales Songbuch für Android-Tablets. Alben, Songliste und Editor stehen auf breiten Bildschirmen nebeneinander. Du kannst mit Touch, Tastatur und Maus arbeiten.
 
-[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.11](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.11) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.11/LyricsAssist-1.11-source.zip)
+[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.12](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.12) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.12/LyricsAssist-1.12-source.zip)
 
 Android 9+ · Deutsch und Englisch · Hell und dunkel · Kein Konto nötig
 
 Ab Version 1.11 startest du bei einer Neuinstallation auf Englisch. Wähle **… → Settings → Language → Deutsch**. Die App merkt sich deine Wahl. Nach jedem Update siehst du die Änderungen einmal beim Öffnen und jederzeit unter **Einstellungen → Was ist neu?**.
+
+## WLAN-Abgleich mit Windows
+
+Optional ab Android 1.12 mit der lokalen Windows-Testversion. Diese Android-Veröffentlichung enthält keinen Windows-Download. Vor der ersten Verbindung eine JSON-Sicherung anlegen. Öffne am PC **… → Wi-Fi sync**. Auf dem Android-Gerät findest du **… → WLAN-Abgleich mit Windows → QR-Code scannen**. Vergleiche Adresse und Prüfcode. Bestätige nur auf deinen eigenen Geräten. Der QR-Code gilt drei Minuten für eine Kopplung. Der Kamerazugriff ist freiwillig. Die App wertet die Bilder nur im Scanner auf dem Gerät aus.
+
+Der Abgleich läuft über TLS mit dem im QR-Code festgelegten Zertifikat. Beide Geräte müssen im selben privaten IPv4-Teilnetz erreichbar sein. Android prüft bei geöffneter, entsperrter App ungefähr alle zwölf Sekunden in Schreibpausen. Während der Beat spielt, bei Autoscroll oder in Menüs wartet der automatische Abgleich. Der PC muss laufen und die Windows-App geöffnet sein. Beide Geräte behalten ihre Bibliothek auch offline.
+
+Alben, Songs, Textfassungen, Bilder, Favoriten und Papierkorb werden in beide Richtungen übertragen. Audiodateien und lokale Dateipfade bleiben auf dem jeweiligen Gerät. Bei gleichzeitigen Textänderungen bleibt die PC-Fassung im Original und die Android-Fassung wird als Kopie mit „(Android)“ angelegt. Bei widersprüchlichen Albumänderungen hat die PC-Fassung Vorrang. Pro Übertragung dürfen höchstens 64 MiB je Richtung anfallen, einschließlich der eingebetteten Bilder. Beim ersten Verbinden wird die ganze Bibliothek übertragen. „Verbindung trennen“ auf beiden Geräten beendet die Kopplung. Bereits übertragene Daten bleiben erhalten.
 
 ## Die erste Strophe
 
@@ -25,7 +33,7 @@ Lade die APK aus der neuesten Veröffentlichung. Die öffentliche Vorgängervers
 
 ## Deine Bibliothek
 
-Schreiben und Beat-Wiedergabe funktionieren offline. Für Updates kontaktiert LyricsAssist GitHub über HTTPS. Dabei sind IP-Adresse und App-Version für GitHub sichtbar. Die App überträgt keine Bibliotheksinhalte. Die optionale App-Sperre nutzt die von Android zugelassenen Anmeldemethoden. Sie verschlüsselt die Dateien nicht.
+Schreiben und Beat-Wiedergabe funktionieren offline. Für Updates kontaktiert LyricsAssist GitHub über HTTPS. Dabei sind IP-Adresse und App-Version für GitHub sichtbar. Deine Bibliothek wird nicht an GitHub gesendet. Die optionale App-Sperre nutzt die von Android zugelassenen Anmeldemethoden. Sie verschlüsselt die Dateien nicht.
 
 Sichere deine Bibliothek regelmäßig und vor einer Deinstallation. Bewahre die unverschlüsselte JSON-Datei geschützt auf. Sie enthält auch Cover, Zeitmarken, Verlauf und Papierkorb. Beats separat aufbewahren und nach dem Import erneut verknüpfen.
 
@@ -33,7 +41,7 @@ Sichere deine Bibliothek regelmäßig und vor einer Deinstallation. Bewahre die 
 
 **Write lyrics while listening to a local beat.** Organize songs by album, EP or single. Loop a passage, insert a verse, hook, bridge or unnamed cue and tap its timestamp to jump back. Use the list next to ◇ or Alt + ↑ / ↓ to navigate sections without seeking the beat. Hold the lyrics to start auto-scroll, or press F10. While typing, hold the empty space next to a line. Each song remembers its pace. Use **−** and **+** for fine adjustments. Double-tap scrolling lyrics for a permanent 0.1 lines/s increase, or hold for temporary double speed. Swipe and release to resume at a new line. Active scrolling pauses and resumes with the beat. Keep previous drafts, export plain text and back up your library. The editor works offline, with English and German interfaces.
 
-[Download the latest signed APK](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest). New installs start in English. You can switch to German in **Settings → Language**. After an update, you’ll see a short summary once. You can read it again under **Settings → What’s new?**. Open **Settings → Updates** to install future releases or turn off automatic checks. From 1.9, updates open the Android confirmation directly when needed. Update requests to GitHub disclose the IP address and app version. Songs and artwork stay on the device. Backups are unencrypted. Store them privately and keep linked audio files separately.
+[Download the latest signed APK](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest). New installs start in English. You can switch to German in **Settings → Language**. After an update, you’ll see a short summary once. You can read it again under **Settings → What’s new?**. Open **Settings → Updates** to install future releases or turn off automatic checks. From 1.9, updates open the Android confirmation directly when needed. Update requests to GitHub disclose the IP address and app version. GitHub does not receive your library. Android 1.12 adds optional Wi-Fi sync with the private Windows test build, which is not distributed in this release. Scan the code in Settings and confirm on both devices. The camera reads the QR code locally. Lyrics, history, artwork, favorites and trash sync in both directions while the apps are open and idle on the same local network. Audio stays local. If you edit a song on both devices, check the separate (Android) copy. Disconnect on both devices to stop sharing. Backups are unencrypted. Store them privately and keep linked audio files separately.
 
 ## Source and verification
 
