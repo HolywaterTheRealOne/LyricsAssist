@@ -2,13 +2,29 @@
 
 **Texte schreiben, während der Beat läuft.** LyricsAssist ist ein lokales Songbuch für Android-Tablets. Alben, Songliste und Editor stehen auf breiten Bildschirmen nebeneinander. Du kannst mit Touch, Tastatur und Maus arbeiten.
 
-[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.18](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.18) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.18/LyricsAssist-1.18-source.zip)
+[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.19](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.19) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.19/LyricsAssist-1.19-source.zip)
 
 Android 9+ · Deutsch und Englisch · Hell und dunkel · Kein Konto nötig
 
 Ab Version 1.11 startest du bei einer Neuinstallation auf Englisch. Wähle **… → Settings → Language → Deutsch**. Die App merkt sich deine Wahl. Nach jedem Update siehst du die Änderungen einmal beim Öffnen und jederzeit unter **Einstellungen → Was ist neu?**.
 
-## LyricsAssist 1.18 für Android
+## LyricsAssist 1.19 für Android
+
+**LyricsAssist 1.19 für Android** verbessert das Schreiben, Aufnehmen und Verbinden mit Windows.
+
+- **QR-Scanner** – Halte den ganzen QR-Code in den quadratischen Rahmen. Vorschau und Erkennung nutzen denselben Mittelpunkt. Wenn die Kamera es unterstützt, legt die App Fokus und Belichtungsmessung auf diesen Bereich. Tippe auf das Bild, um erneut zu fokussieren.
+- **Notizen** – Das rote × fragt vor dem Löschen der Notiz nach. Der Songtext bleibt unverändert. Tippe zum Schließen neben die Sprechblase.
+- **Aufnahmen** – Nach dem Speichern öffnet das Kopfhörersymbol den letzten Take in einem eigenen Player. Der Beat pausiert. Das Mikrofon bleibt für weitere Aufnahmen erreichbar.
+- **Audio** – Die Auswahl fasst doppelte interne Mikrofone zusammen und blendet technische Audiokanäle aus. Verfügbare externe Geräte wie USB-Mikrofone bleiben wählbar.
+- **Status** – Tippe auf das Symbol in Albumliste, Songliste oder Titelbild und wähle den neuen Status direkt aus.
+
+Für die Firewall-Hilfe am PC ist Windows 1.3.1 vorgesehen. Bereits vorhandene Kopplungen bleiben erhalten. Die APK ist signiert. Funktionstests auf Geräten stehen aus.
+
+### English
+
+Fit the entire QR code inside the square. Supported cameras use centered focus and exposure. Tap to refocus. The red × now asks to delete the note without changing lyrics. After recording, open the latest take in its own player with the headphones button. The beat pauses. Device selection hides technical channels and duplicate internal mics. Tap a status symbol to change it directly. Existing pairings stay in place. Device testing is pending.
+
+## Funktionen
 
 LyricsAssist ist ein lokales Songbuch für Android. Schreibe Lyrics, höre deinen Beat und nimm deine Stimme auf.
 
@@ -18,7 +34,7 @@ LyricsAssist ist ein lokales Songbuch für Android. Schreibe Lyrics, höre deine
 - **Geräte verbinden** – Neuinstallationen können direkt mit Windows starten. Der QR-Scanner nutzt eine höhere Zielauflösung und unterstützt Antippen zum Fokussieren. Für Windows 1.3.0 gibt es alternativ einen kopierbaren Einmalcode. Beide Codes sind vertraulich und gelten drei Minuten. Vergleiche die sechs Prüfzeichen auf beiden Geräten.
 - **Tailscale** – Wähle auf dem PC die Tailscale-Adresse für eine neue Kopplung. Beide Geräte müssen im selben Tailnet sein. Der PC muss erreichbar bleiben. Vor dem Zusammenführen bitte beide Bibliotheken sichern. Alle gekoppelten Geräte teilen die Bibliothek. Audio, Notizen und eingelernte Einsätze bleiben lokal und sind im JSON-Export nicht enthalten.
 
-Für das Update verwende die APK oder die Updatefunktion. Der Android-Quellcode liegt im separaten **LyricsAssist-1.18-source.zip**. Diese Version wurde kompiliert und signiert. Funktionstests auf Geräten stehen aus.
+Für das Update verwende die APK oder die Updatefunktion. Der Android-Quellcode liegt im separaten **LyricsAssist-1.19-source.zip**. Diese Version wurde kompiliert und signiert. Funktionstests auf Geräten stehen aus.
 
 ### English
 
