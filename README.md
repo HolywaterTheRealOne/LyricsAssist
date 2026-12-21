@@ -2,29 +2,29 @@
 
 **Texte schreiben, während der Beat läuft.** LyricsAssist ist ein lokales Songbuch für Android-Tablets. Alben, Songliste und Editor stehen auf breiten Bildschirmen nebeneinander. Du kannst mit Touch, Tastatur und Maus arbeiten.
 
-[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.20](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.20) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.20/LyricsAssist-1.20-source.zip)
+[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.21](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.21) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.21/LyricsAssist-1.21-source.zip)
 
 Android 9+ · Deutsch und Englisch · Hell und dunkel · Kein Konto nötig
 
 Ab Version 1.11 startest du bei einer Neuinstallation auf Englisch. Wähle **… → Settings → Language → Deutsch**. Die App merkt sich deine Wahl. Nach jedem Update siehst du die Änderungen einmal beim Öffnen und jederzeit unter **Einstellungen → Was ist neu?**.
 
-## LyricsAssist 1.20 für Android
+## LyricsAssist 1.21 für Android
 
-**LyricsAssist 1.20 für Android** bringt dich mit einem Tipp zur richtigen Textstelle. Für die neuen Kopplungsfunktionen brauchst du [LyricsAssist für Windows ab 1.3.2](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest).
+**LyricsAssist 1.21 für Android** gibt der Wellenform die gesamte Breite des Editors. Die Tasten für Aufnahme und Wiedergabe sitzen darunter.
 
-- **Startbibliothek wählen** – Nach QR-Scan oder Einmalcode wählst du auf Android zwischen beiden Bibliotheken, nur PC und nur Android. Standardmäßig werden beide zusammengeführt. Bei einer einzelnen Quelle wird die andere Bibliothek nach Bestätigung gesichert und ersetzt. Eine leere Quelle ohne Songs und Alben kann keine andere Bibliothek ersetzen.
-- **Sicherung vor dem Ersetzen** – Auf Android findest du die bisherige Bibliothek unter **Sicherungen → Vor dem Koppeln**, am PC unter `%LOCALAPPDATA%\LyricsAssist\PairingBackups`. Die lokale JSON-Datei enthält Songs, Versionen, Alben und Cover. Audio, Notizen und lokale Einstellungen sind nicht enthalten. Sichere wichtige Dateien separat. Danach synchronisieren die Geräte in beide Richtungen. Weitere gekoppelte Geräte können Songs wieder hinzufügen.
-- **Verbindung prüfen** – Tippe unter **WLAN-Abgleich** auf den PC und dann auf **Neu verbinden**. Ein Netzausfall lässt die Kopplung bestehen. Bei **Trennen** erhält die Gegenseite beim nächsten Kontakt eine Abmeldung. Lass beide Apps dafür erreichbar. Windows hält eine ausstehende Abmeldung bis zu 30 Tage bereit. Die Songs bleiben erhalten.
-- **Beat und Text** – Tippe in der Wellenform auf den Tag-Namen oder den Strich. Die Wiedergabe startet dort und der Text springt mit. Für **Dem Beat folgen** gehört jede Zeitmarke auf eine eigene Zeile vor dem Einsatz, zum Beispiel `[Hook] · 00:32.00`. Setze die Zeiten in aufsteigender Reihenfolge.
-- **Tags und Bars** – Gib ausgeblendete Namen wie Hook erneut ein und wähle, ob sie nummeriert werden sollen. Die Bar-Schätzung zählt Textzeilen ohne Überschriften. Mit `|` trennst du mehrere Bars in einer Zeile.
+- **Direkt zum Einsatz** – Tippe auf den beschrifteten Kopf über einem Tag-Strich. Der Beat startet am Einsatz und der Songtext springt mit. Bei sehr nahen Zeitmarken öffnet sich eine Auswahl mit Namen und Zeiten. Im unteren Teil der Welle kannst du weiterhin frei spulen.
+- **Status auf einen Blick** – Der grüne Haken steht für Fertig und Veröffentlicht, die Sanduhr für In Arbeit und Aufnahmebereit. Das rote Kreuz kennzeichnet Kein Status, Idee und Aufgenommen. Alle sieben Bezeichnungen bleiben erhalten.
+- **Bars beim Rappen** – Im 4/4-Takt zählen vier Schläge als ein Bar. Die App rechnet mit Zeit und Tempo. Die Zahl der geschriebenen Zeilen ändert den Taktzähler nicht. Bei 120 BPM ergeben 32 Sekunden 16 Bars.
+- **Tempo kontrollieren** – Tippe unten auf die Zählleiste oder öffne **… → Bars und Tempo** am Player. Dort findest du die Gesamtzahl inklusive Intro und Outro sowie die einzelnen Abschnitte zwischen den Zeitmarken. Eine A–B-Schleife wird separat angezeigt. Du kannst die BPM eingeben oder den Puls mittippen und die Schläge pro Takt einstellen.
+- **Automatik** – Bei leerem BPM-Feld nutzt die App eine Angabe wie **90 BPM** im Dateinamen oder schätzt das Tempo lokal aus der Audiodatei. Halbes oder doppeltes Tempo ist möglich. Bei Tempowechseln oder Pausen kann die Schätzung abweichen. Die Tempoeinstellung bleibt auf dem Gerät. Ohne Beat kann die App aus zwei Zeitmarken und manuell gesetzten BPM die dazwischenliegenden Bars berechnen. Ohne Zeitbasis lassen sich Bars mit **|** abgrenzen. Ohne verwertbare Angaben erscheint ein Strich.
 
-Die signierte APK ist das Update. Der Android-Quellcode liegt im separaten Projektarchiv. Die Funktionstests stehen noch aus.
+Die signierte APK ist das Update. Das Android-Projekt gibt es als separates ZIP-Archiv. Die Funktionstests stehen noch aus.
 
 ### English
 
-Choose both libraries, PC only or Android only after scanning or entering a code. A single source replaces the destination after confirmation and a local JSON backup. Audio, notes and settings are excluded. Sync then runs both ways. Other devices can bring songs back. Use Windows 1.3.2 or newer. Reconnect retries a saved link. Unpairing takes effect remotely on next contact, with Windows retaining an outstanding notice for up to 30 days.
+The waveform spans the editor. Playback and recording controls sit below it. Select a marker head to jump in the lyrics and play from that point. Overlapping markers open a list. All seven statuses use a consistent green check, hourglass or red cross.
 
-Tap a waveform label or marker to jump in the lyrics and play the beat there. Enter a hidden tag again to restore it and choose automatic numbering. Each nonempty lyric line counts as one estimated bar. Use `|` for multiple bars on a line. Functional testing is pending.
+Open the counter or **… → Bars and tempo** to check totals for the beat, timed sections and A–B loop. A bar in 4/4 lasts four beats. The estimate uses duration and tempo. Type or tap BPM to override a filename hint or local audio estimate. Check for half or double tempo. A single tempo may be inaccurate for songs with tempo changes. Without a beat, supply timed markers and BPM or separate bars with **|**. Functional testing is pending.
 
 ## Funktionen
 
@@ -36,7 +36,7 @@ LyricsAssist ist ein lokales Songbuch für Android. Schreibe Lyrics, höre deine
 - **Geräte verbinden** – Neuinstallationen können direkt mit Windows starten. Der QR-Scanner nutzt eine höhere Zielauflösung und unterstützt Antippen zum Fokussieren. Für Windows 1.3.0 gibt es alternativ einen kopierbaren Einmalcode. Beide Codes sind vertraulich und gelten drei Minuten. Vergleiche die sechs Prüfzeichen auf beiden Geräten.
 - **Tailscale** – Wähle auf dem PC die Tailscale-Adresse für eine neue Kopplung. Beide Geräte müssen im selben Tailnet sein. Der PC muss erreichbar bleiben. Vor dem Zusammenführen bitte beide Bibliotheken sichern. Alle gekoppelten Geräte teilen die Bibliothek. Audio, Notizen und eingelernte Einsätze bleiben lokal und sind im JSON-Export nicht enthalten.
 
-Für das Update verwende die APK oder die Updatefunktion. Der Android-Quellcode liegt im separaten **LyricsAssist-1.20-source.zip**. Diese Version wurde kompiliert und signiert. Funktionstests auf Geräten stehen aus.
+Für das Update verwende die APK oder die Updatefunktion. Der Android-Quellcode liegt im separaten **LyricsAssist-1.21-source.zip**. Diese Version wurde kompiliert und signiert. Funktionstests auf Geräten stehen aus.
 
 ### English
 
