@@ -2,32 +2,32 @@
 
 **Texte schreiben, während der Beat läuft.** LyricsAssist ist ein lokales Songbuch für Android-Tablets. Alben, Songliste und Editor stehen auf breiten Bildschirmen nebeneinander. Du kannst mit Touch, Tastatur und Maus arbeiten.
 
-[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.23](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.23) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.23/LyricsAssist-1.23-source.zip)
+[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.24](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.24) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.24/LyricsAssist-1.24-source.zip)
 
 Android 9+ · Deutsch und Englisch · Hell und dunkel · Kein Konto nötig
 
 Ab Version 1.11 startest du bei einer Neuinstallation auf Englisch. Wähle **… → Settings → Language → Deutsch**. Die App merkt sich deine Wahl. Nach jedem Update siehst du die Änderungen einmal beim Öffnen und jederzeit unter **Einstellungen → Hilfe & Datenschutz → Was ist neu?**.
 
-## LyricsAssist 1.23 für Android
+## Android 1.24
 
-**LyricsAssist 1.23 für Android** nutzt Heimnetz und Tailscale mit derselben Kopplung.
+**LyricsAssist Android 1.24** bringt ein erstes Mehrspurstudio direkt in den Editor.
 
-- **Einmal verbinden.** Aktualisiere beide Apps auf mindestens Android 1.23 und Windows 1.3.5. Lass sie einmal über die bisherige Verbindung synchronisieren, während Tailscale und das private Heimnetz am PC aktiv sind. Android merkt sich weitere erreichbare Adressen, die der gekoppelte PC über die verschlüsselte Verbindung meldet.
-- **Automatisch wechseln.** Das Tablet bevorzugt das Heimnetz. Wenn der Verbindungsaufbau scheitert, versucht es den anderen verfügbaren Weg. Übertragungen laufen nacheinander. Bricht eine laufende Übertragung ab, wartet die App auf den nächsten Abgleich.
-- **Den Weg erkennen.** Der PC zeigt das Netzwerk über dem QR-Code an. Android nennt es nach dem Scan vor der Bestätigung. Unter **Geräte & Sync** siehst du die verfügbaren bzw. gespeicherten Wege und den letzten Kontakt.
-- **Zurück.** Der Pfeil oben links führt im Einstellungsmenü eine Ebene zurück. Das × schließt das Fenster.
+- **Studio** öffnen, Beat laden und am Mikrofon aufnehmen. Links bleibt der Text sichtbar, rechts liegen Beat und Stimmen auf einer gemeinsamen Zeitleiste. Mit **M** schaltest du eine Spur stumm. Ziehe eine Stimme nach links oder rechts und schalte **Snap** für freie Positionierung aus. Zoome mit zwei Fingern, Strg + Mausrad oder den Tasten + und −.
+- **Audio** · Wähle unter Studio → Audio die gewünschte Ein- und Ausgabe. Android entscheidet über die tatsächliche Route. Neue Aufnahmen sind WAV in 48 kHz, 16 Bit, mono. Vorhandene M4A-Aufnahmen bleiben nutzbar. Auf schmalen Bildschirmen stehen die Spuren unter dem Text.
+- **Medien** über dem Papierkorb sammelt Verweise auf lokale Beats. Du kannst einen Beat für mehrere Songs verwenden. Beim Entfernen aus der Liste bleiben die Datei und bestehende Zuordnungen erhalten.
+- **Abschnitte einfügen** · Schreibe `[Strophe 1]  ·  00:11.60` in eine eigene Zeile. Beim Einfügen erkennt LyricsAssist den Abschnitt und legt die passende Taste an. Mit passendem Beat springst du direkt zur Zeitmarke. Halte die Marke in der Wellenform gedrückt, um rechts oben die Zeit zu entfernen.
+- **Autoscroll** wartet, bis der Schwung deiner manuellen Bewegung abgeklungen ist. Ziehe ausgewählte Songs gemeinsam in den Papierkorb oder nutze den Löschknopf. Das rote Kreuz steht nur noch für „Kein Status“, die Gedankenblase für „Idee“ und ein grüner Haken auch für „Aufgenommen“.
+- **Abgleich** · Android 1.24 und Windows 1.4.0 prüfen nach dem ersten Abgleich regelmäßig den Änderungsstand. Unveränderte Bibliotheken werden dabei übersprungen. Ein regelmäßiger vollständiger Vergleich der Versionsstände bleibt als Rückversicherung. Die Hauptansicht zeigt einen gemeinsamen Status. Einzelne Verbindungen findest du unter Geräte & Sync. Die Tastaturtaste fordert die Bildschirmtastatur gezielter an. Im Fokusmodus blendet die App die untere Systemleiste aus, soweit Android es zulässt.
 
-Für unterwegs brauchen beide Geräte eine Tailscale-Verbindung im selben Tailnet und gegenseitigen Zugriff. Der PC muss wach bleiben. LyricsAssist darf im Infobereich laufen. Halte die Android-App geöffnet und entsperrt und schließe die Menüs für den automatischen Abgleich. Firewall-Regeln und die Tailscale-Konfiguration werden durch das Update nicht geändert. Bereits getrennt angelegte Kopplungen bleiben eigenständig.
-
-Als signierte APK mit separatem Quellarchiv verfügbar. Funktionstests stehen aus.
+**Hinweise** · Schließe USB-Geräte vor der Auswahl an. Verwende Kopfhörer. Die Stimme bleibt eine eigene Spur. Beats, Aufnahmen und Spurpositionen bleiben lokal und sind von der Textsicherung und dem Geräteabgleich ausgenommen. WAV benötigt mehr Speicher. Signierte APK mit separatem Quellarchiv. Praktische Geräte- und Audiotests stehen aus.
 
 ### English
 
-Update to Android 1.23 and Windows 1.3.5 or later. Sync once over your existing connection with Tailscale and the private home network active on the PC. The PC shares additional addresses over the authenticated connection. Android prefers the local network and can fall back to Tailscale when connecting. Interrupted transfers are retried on a later sync. Existing separate pairings stay separate.
+Open **Studio** to record separate vocal takes over your beat. Choose input and output, mute tracks with **M**, drag takes, switch **Snap** on or off and zoom with pinch, Ctrl + wheel or the zoom buttons. New mono WAV takes use 48 kHz, 16 bit. Android controls actual routing. The keyboard button and immersive navigation have also been updated.
 
-The QR screen and pairing confirmation identify the network. Check **Devices & sync** for routes and the last connection. Use the top left arrow to go back in settings.
+Use **Media** to reuse local beats. Paste headings like `[Verse 1]  ·  00:11.60` on separate lines. Auto-scroll resumes after manual scrolling settles. Drag selected songs to Trash. Status icons and cue removal are clearer. Android 1.24 and Windows 1.4.0 check for changes before exchanging data, with periodic revision checks.
 
-Keep the PC awake, both devices connected to the same tailnet and the Android app unlocked in the foreground with menus closed. The Windows app can run in the tray. The update leaves firewall and Tailscale settings unchanged. Functional testing is pending.
+Connect USB devices first and use headphones. Beats, takes and studio settings stay local, outside text backups and sync. Device and audio testing is pending.
 
 ## Funktionen
 
@@ -39,7 +39,7 @@ LyricsAssist ist ein lokales Songbuch für Android. Schreibe Lyrics, höre deine
 - **Geräte verbinden** – Neuinstallationen können direkt mit Windows starten. Der QR-Scanner nutzt eine höhere Zielauflösung und unterstützt Antippen zum Fokussieren. Für Windows 1.3.0 gibt es alternativ einen kopierbaren Einmalcode. Beide Codes sind vertraulich und gelten drei Minuten. Vergleiche die sechs Prüfzeichen auf beiden Geräten.
 - **Tailscale** – Wähle auf dem PC die Tailscale-Adresse für eine neue Kopplung. Beide Geräte müssen im selben Tailnet sein. Der PC muss erreichbar bleiben. Vor dem Zusammenführen bitte beide Bibliotheken sichern. Alle gekoppelten Geräte teilen die Bibliothek. Audio, Notizen und eingelernte Einsätze bleiben lokal und sind im JSON-Export nicht enthalten.
 
-Für das Update verwende die APK oder die Updatefunktion. Der Android-Quellcode liegt im separaten **LyricsAssist-1.23-source.zip**. Diese Version wurde kompiliert und signiert. Funktionstests auf Geräten stehen aus.
+Für das Update verwende die APK oder die Updatefunktion. Der Android-Quellcode liegt im separaten **LyricsAssist-1.24-source.zip**. Diese Version wurde kompiliert und signiert. Funktionstests auf Geräten stehen aus.
 
 ### English
 
