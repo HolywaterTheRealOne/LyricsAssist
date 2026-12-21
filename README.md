@@ -2,41 +2,43 @@
 
 **Texte schreiben, während der Beat läuft.** LyricsAssist ist ein lokales Songbuch für Android-Tablets. Alben, Songliste und Editor stehen auf breiten Bildschirmen nebeneinander. Du kannst mit Touch, Tastatur und Maus arbeiten.
 
-[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.21](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.21) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.21/LyricsAssist-1.21-source.zip)
+[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.22](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.22) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.22/LyricsAssist-1.22-source.zip)
 
 Android 9+ · Deutsch und Englisch · Hell und dunkel · Kein Konto nötig
 
-Ab Version 1.11 startest du bei einer Neuinstallation auf Englisch. Wähle **… → Settings → Language → Deutsch**. Die App merkt sich deine Wahl. Nach jedem Update siehst du die Änderungen einmal beim Öffnen und jederzeit unter **Einstellungen → Was ist neu?**.
+Ab Version 1.11 startest du bei einer Neuinstallation auf Englisch. Wähle **… → Settings → Language → Deutsch**. Die App merkt sich deine Wahl. Nach jedem Update siehst du die Änderungen einmal beim Öffnen und jederzeit unter **Einstellungen → Hilfe & Datenschutz → Was ist neu?**.
 
-## LyricsAssist 1.21 für Android
+## LyricsAssist 1.22 für Android
 
-**LyricsAssist 1.21 für Android** gibt der Wellenform die gesamte Breite des Editors. Die Tasten für Aufnahme und Wiedergabe sitzen darunter.
+**LyricsAssist 1.22 für Android** macht die Leiste unter dem Beat übersichtlicher und vereinfacht das Bearbeiten von Zeitmarken.
 
-- **Direkt zum Einsatz** – Tippe auf den beschrifteten Kopf über einem Tag-Strich. Der Beat startet am Einsatz und der Songtext springt mit. Bei sehr nahen Zeitmarken öffnet sich eine Auswahl mit Namen und Zeiten. Im unteren Teil der Welle kannst du weiterhin frei spulen.
-- **Status auf einen Blick** – Der grüne Haken steht für Fertig und Veröffentlicht, die Sanduhr für In Arbeit und Aufnahmebereit. Das rote Kreuz kennzeichnet Kein Status, Idee und Aufgenommen. Alle sieben Bezeichnungen bleiben erhalten.
-- **Bars beim Rappen** – Im 4/4-Takt zählen vier Schläge als ein Bar. Die App rechnet mit Zeit und Tempo. Die Zahl der geschriebenen Zeilen ändert den Taktzähler nicht. Bei 120 BPM ergeben 32 Sekunden 16 Bars.
-- **Tempo kontrollieren** – Tippe unten auf die Zählleiste oder öffne **… → Bars und Tempo** am Player. Dort findest du die Gesamtzahl inklusive Intro und Outro sowie die einzelnen Abschnitte zwischen den Zeitmarken. Eine A–B-Schleife wird separat angezeigt. Du kannst die BPM eingeben oder den Puls mittippen und die Schläge pro Takt einstellen.
-- **Automatik** – Bei leerem BPM-Feld nutzt die App eine Angabe wie **90 BPM** im Dateinamen oder schätzt das Tempo lokal aus der Audiodatei. Halbes oder doppeltes Tempo ist möglich. Bei Tempowechseln oder Pausen kann die Schätzung abweichen. Die Tempoeinstellung bleibt auf dem Gerät. Ohne Beat kann die App aus zwei Zeitmarken und manuell gesetzten BPM die dazwischenliegenden Bars berechnen. Ohne Zeitbasis lassen sich Bars mit **|** abgrenzen. Ohne verwertbare Angaben erscheint ein Strich.
+- **Alle vier Werte im Blick.** Wörter, Zeilen, Silben und Bars teilen sich bei wenig Platz auf zwei Zeilen auf. Die Wellenform behält die volle Breite.
+- **Zeitmarke entfernen.** Halte die Beschriftung über der Wellenform gedrückt. Tippe anschließend auf das rote ×. Bei gruppierten Marken wählst du den gewünschten Einsatz aus. Überschrift und Songtext bleiben erhalten. Ein kurzer Tipp springt weiterhin zum Einsatz.
+- **Kürzeres Songmenü.** Im geöffneten Song findest du Notizen, Aufnahmen und Autoscroll unter **Song-Werkzeuge**. Den Status änderst du direkt am Symbol. Einzelne Songs verschiebst du per Drag & Drop.
+- **Aufgeräumte Einstellungen.** Allgemein, Bibliothek und Über LyricsAssist bündeln die Optionen. Unter **Audioeinstellungen** findest du die Ein- und Ausgabe.
 
-Die signierte APK ist das Update. Das Android-Projekt gibt es als separates ZIP-Archiv. Die Funktionstests stehen noch aus.
+Nutze die Updatefunktion oder installiere die signierte APK über deine bestehende Installation. Das Android-Projekt liegt im separaten Quellarchiv. Funktionstests stehen noch aus.
 
 ### English
 
-The waveform spans the editor. Playback and recording controls sit below it. Select a marker head to jump in the lyrics and play from that point. Overlapping markers open a list. All seven statuses use a consistent green check, hourglass or red cross.
+- Word, line, syllable and bar counts switch to two rows when space is tight.
+- Touch and hold a label above the waveform, then select the red × to remove just its timestamp. For grouped cues, choose which one to remove. A short tap still jumps to the cue.
+- Find notes, recordings and autoscroll under **Song tools** in the open song. Drag individual songs to move them.
+- Settings now groups options under General, Library and About LyricsAssist.
 
-Open the counter or **… → Bars and tempo** to check totals for the beat, timed sections and A–B loop. A bar in 4/4 lasts four beats. The estimate uses duration and tempo. Type or tap BPM to override a filename hint or local audio estimate. Check for half or double tempo. A single tempo may be inaccurate for songs with tempo changes. Without a beat, supply timed markers and BPM or separate bars with **|**. Functional testing is pending.
+Update in the app or install the signed APK. Source code is included in a separate archive. Functional testing is pending.
 
 ## Funktionen
 
 LyricsAssist ist ein lokales Songbuch für Android. Schreibe Lyrics, höre deinen Beat und nimm deine Stimme auf.
 
-- **Mikrofon** – Tippe für Start und Stopp oder halte den Knopf bis zum Ende des Takes. Die Stimme bleibt als eigene Aufnahme auf dem Gerät. Unter Einstellungen → Audio-Geräte kannst du für die Sitzung einen Eingang und Ausgang anfordern. Die tatsächliche Route hängt von Android und der Hardware ab. Verwende Kopfhörer.
+- **Mikrofon** – Tippe für Start und Stopp oder halte den Knopf bis zum Ende des Takes. Die Stimme bleibt als eigene Aufnahme auf dem Gerät. Unter Einstellungen → Audioeinstellungen kannst du für die Sitzung einen Eingang und Ausgang anfordern. Die tatsächliche Route hängt von Android und der Hardware ab. Verwende Kopfhörer.
 - **Navigation** – Tippe eine Zeitmarke in der Wellenform an. Die Pfeile am rechten Rand springen zwischen Abschnitten. Aktiviere beim Erstellen eines Tags die Nummerierung. Halte einen Tag und tippe auf den Papierkorb, um die Schaltfläche zu entfernen.
 - **Mehr Platz** – Kompakterer Kopfbereich, horizontale Auswahlleiste, Wortnotizen als Sprechblasen, farbige Suchtreffer, Statuszeichen und geschätzte Silbenzahl.
 - **Geräte verbinden** – Neuinstallationen können direkt mit Windows starten. Der QR-Scanner nutzt eine höhere Zielauflösung und unterstützt Antippen zum Fokussieren. Für Windows 1.3.0 gibt es alternativ einen kopierbaren Einmalcode. Beide Codes sind vertraulich und gelten drei Minuten. Vergleiche die sechs Prüfzeichen auf beiden Geräten.
 - **Tailscale** – Wähle auf dem PC die Tailscale-Adresse für eine neue Kopplung. Beide Geräte müssen im selben Tailnet sein. Der PC muss erreichbar bleiben. Vor dem Zusammenführen bitte beide Bibliotheken sichern. Alle gekoppelten Geräte teilen die Bibliothek. Audio, Notizen und eingelernte Einsätze bleiben lokal und sind im JSON-Export nicht enthalten.
 
-Für das Update verwende die APK oder die Updatefunktion. Der Android-Quellcode liegt im separaten **LyricsAssist-1.21-source.zip**. Diese Version wurde kompiliert und signiert. Funktionstests auf Geräten stehen aus.
+Für das Update verwende die APK oder die Updatefunktion. Der Android-Quellcode liegt im separaten **LyricsAssist-1.22-source.zip**. Diese Version wurde kompiliert und signiert. Funktionstests auf Geräten stehen aus.
 
 ### English
 
@@ -55,11 +57,11 @@ Wähle auf einem breiten Tablet einen Song links im Album, um die mittlere Liste
 ## WLAN-Abgleich mit Windows
 
 **Mehrere PCs koppeln**  
-Wähle in Android **Einstellungen → WLAN-Abgleich mit Windows → Weiteren PC verbinden**. Scanne den Code des neuen PCs, vergleiche den Prüfcode und bestätige auf beiden Seiten. Gib jeder Verbindung einen Namen wie „Studio“ oder „Laptop“. Tippe später auf einen PC, um ihn umzubenennen, sofort abzugleichen oder einzeln zu trennen. Die bisherige Kopplung bleibt erhalten.
+Wähle in Android **Einstellungen → Geräte & Sync → Weiteren PC verbinden**. Scanne den Code des neuen PCs, vergleiche den Prüfcode und bestätige auf beiden Seiten. Gib jeder Verbindung einen Namen wie „Studio“ oder „Laptop“. Tippe später auf einen PC, um ihn umzubenennen, sofort abzugleichen oder einzeln zu trennen. Die bisherige Kopplung bleibt erhalten.
 
 Android gleicht die gemeinsame Bibliothek nacheinander mit erreichbaren PCs ab. Dadurch können Änderungen von einem PC über Android auch andere PCs und deren gekoppelte Geräte erreichen. Schließe das Menü, damit der automatische Abgleich weiterläuft. Die Namen der Verbindungen und lokale Beatdateien bleiben auf dem jeweiligen Gerät.
 
-Optional mit [LyricsAssist für Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest). Kopple jedes Android-Gerät per eigenem QR-Code. Alle verbundenen Geräte erhalten über den PC die gemeinsame Bibliothek. Vor der ersten Verbindung eine JSON-Sicherung anlegen. Öffne am PC **… → Wi-Fi sync**. Auf dem Android-Gerät findest du **… → WLAN-Abgleich mit Windows → QR-Code scannen**. Vergleiche Adresse und Prüfcode. Bestätige nur auf deinen eigenen Geräten. Der QR-Code gilt drei Minuten für eine Kopplung. Der Kamerazugriff ist freiwillig. Die App wertet die Bilder nur im Scanner auf dem Gerät aus.
+Optional mit [LyricsAssist für Windows](https://github.com/HolywaterTheRealOne/LyricsAssist-Windows/releases/latest). Kopple jedes Android-Gerät per eigenem QR-Code. Alle verbundenen Geräte erhalten über den PC die gemeinsame Bibliothek. Vor der ersten Verbindung eine JSON-Sicherung anlegen. Öffne am PC **… → Settings → Devices & sync**. Auf dem Android-Gerät findest du **… → Einstellungen → Geräte & Sync → QR-Code scannen**. Vergleiche Adresse und Prüfcode. Bestätige nur auf deinen eigenen Geräten. Der QR-Code gilt drei Minuten für eine Kopplung. Der Kamerazugriff ist freiwillig. Die App wertet die Bilder nur im Scanner auf dem Gerät aus.
 
 Der Abgleich läuft über TLS mit dem im QR-Code festgelegten Zertifikat. Nutze dasselbe private IPv4-Netz oder eine gemeinsame Tailscale-Verbindung. Für das neue Verhalten auf beiden Geräten Android 1.18 und Windows 1.3.0 verwenden.
 
@@ -92,7 +94,7 @@ Sichere deine Bibliothek regelmäßig und vor einer Deinstallation. Bewahre die 
 
 ## English
 
-In **Settings → Wi-Fi sync with Windows → Connect another PC**, scan a fresh QR code and choose a local name for each connection. Tap a PC to rename it, reconnect or disconnect it. Android syncs with reachable PCs in turn. All paired PCs and their linked devices share the same library. Only pair your own trusted devices.
+In **Settings → Devices & sync → Connect another PC**, scan a fresh QR code and choose a local name for each connection. Tap a PC to rename it, reconnect or disconnect it. Android syncs with reachable PCs in turn. All paired PCs and their linked devices share the same library. Only pair your own trusted devices.
 
 Hold and drag a song onto an album, EP or single. Drop at the line to reorder songs. Album changes and order sync with Windows 1.3.0.
 
