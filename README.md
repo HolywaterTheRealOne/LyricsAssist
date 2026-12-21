@@ -2,25 +2,27 @@
 
 **Texte schreiben, während der Beat läuft.** LyricsAssist ist ein lokales Songbuch für Android-Tablets. Alben, Songliste und Editor stehen auf breiten Bildschirmen nebeneinander. Du kannst mit Touch, Tastatur und Maus arbeiten.
 
-[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.27](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.27) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.27/LyricsAssist-1.27-source.zip)
+[**Android-App herunterladen**](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/latest) · [Neu in 1.28](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/tag/v1.28) · [Android-Projekt als ZIP](https://github.com/HolywaterTheRealOne/LyricsAssist/releases/download/v1.28/LyricsAssist-1.28-source.zip)
 
 Android 9+ · Deutsch und Englisch · Hell und dunkel · Kein Konto nötig
 
 Ab Version 1.11 startest du bei einer Neuinstallation auf Englisch. Wähle **… → Settings → Language → Deutsch**. Die App merkt sich deine Wahl. Nach jedem Update siehst du die Änderungen einmal beim Öffnen und jederzeit unter **Einstellungen → Hilfe & Datenschutz → Was ist neu?**.
 
-## Android 1.27
+## Android 1.28
 
-**LyricsAssist Android 1.27 · Studio**
+## Studio
 
-- **Wiedergabe** – Die App springt beim Abspielen einer Stimme nicht mehr laufend zum gemeldeten Beat-Zeitpunkt. So sollen kurze Silben nicht wiederholt oder übersprungen werden. Die gespeicherten Audiodateien bleiben unverändert.
-- **Clip auswählen** – Tippe direkt auf die Wellenform einer Stimme. Ein farbiger Rahmen markiert die Aufnahme. Tippe auf die freie Fläche derselben Zeile für die ganze Spur. Mehrfachauswahl und Ziehen bleiben verfügbar.
-- **Zeitachse** – Dezente Rasterlinien passen sich beim Zoomen an. Die Bedienelemente sind kompakter. Die beiden Tasten für 0,1 Sekunden entfallen. Der Sprung zum Anfang und der Zoom bleiben.
+- Play und Leertaste starten oder pausieren die Zeitleiste auch ohne geladenen Beat. Während einer Aufnahme beendet die Leertaste die Aufnahme und speichert sie; während des Countdowns bricht sie den Vorlauf ab.
+- Tippe auf die Zeitangaben oder freie Rasterflächen, um den Wiedergabepunkt zu verschieben. Die Wellenform einer Stimme bleibt direkt auswählbar.
+- **+ Spur** legt einen freien Aufnahmeplatz an. Neue Aufnahmen belegen freie Plätze. Halte eine Aufnahme fest und ziehe sie in eine andere Zeile, um die Reihenfolge zu ändern oder die Plätze zu tauschen. Die Reihenfolge wird lokal gespeichert. Jede Sprachaufnahme belegt eine eigene Spur.
+- Der Papierkorb erscheint beim Festhalten einer Aufnahme. Zum Löschen ziehe die Auswahl hinein und bestätige.
 
-Verwende die Updatefunktion oder **LyricsAssist-1.27.apk**. Das Android-Projekt liegt im separaten Quellarchiv. Praktische Gerätetests stehen aus.
 
 ### English
 
-Vocal playback no longer seeks repeatedly to correct small timing differences with the beat. Existing audio files are unchanged. Tap a vocal waveform to highlight its clip or the surrounding lane to select the track. Studio has slimmer controls and a zoom-aware time grid. The ±0.1 second buttons have been removed. Device testing is pending.
+Use Play or Space to start and pause the studio timeline, including songs without a beat. Space stops and saves an active recording or cancels the count-in. Click the ruler or empty grid to seek. Add an empty lane in one click and drag a held take up or down to swap lanes. Each take occupies its own lane. Drop selected recordings on the bin and confirm to delete.
+
+Praktische Geräte- und Audiotests stehen aus.
 
 ## Funktionen
 
@@ -32,7 +34,7 @@ LyricsAssist ist ein lokales Songbuch für Android. Schreibe Lyrics, höre deine
 - **Geräte verbinden** – Neuinstallationen können direkt mit Windows starten. Der QR-Scanner nutzt eine höhere Zielauflösung und unterstützt Antippen zum Fokussieren. Für Windows 1.3.0 gibt es alternativ einen kopierbaren Einmalcode. Beide Codes sind vertraulich und gelten drei Minuten. Vergleiche die sechs Prüfzeichen auf beiden Geräten.
 - **Tailscale** – Wähle auf dem PC die Tailscale-Adresse für eine neue Kopplung. Beide Geräte müssen im selben Tailnet sein. Der PC muss erreichbar bleiben. Vor dem Zusammenführen bitte beide Bibliotheken sichern. Alle gekoppelten Geräte teilen die Bibliothek. Audio, Notizen und eingelernte Einsätze bleiben lokal und sind im JSON-Export nicht enthalten.
 
-Für das Update verwende die APK oder die Updatefunktion. Der Android-Quellcode liegt im separaten **LyricsAssist-1.27-source.zip**. Diese Version wurde kompiliert und signiert. Funktionstests auf Geräten stehen aus.
+Für das Update verwende die APK oder die Updatefunktion. Der Android-Quellcode liegt im separaten **LyricsAssist-1.28-source.zip**. Diese Version wurde kompiliert und signiert. Funktionstests auf Geräten stehen aus.
 
 ### English
 
